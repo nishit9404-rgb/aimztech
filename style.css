@@ -1,43 +1,70 @@
-@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,800&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500&display=swap");
 
 :root {
     --bg: #050505;
+    --text: #f4f3ef;
     --gray: #a9a8ad;
-    --btn-bg: #ffffff;
-    --btn-red: #e0313f;
+    --argus-red: #e0313f;
+    --heading: #85838a;
     --red: #b8303c;
     --border: #2a2a2e;
     --gradient: linear-gradient(90deg, #ff5c7a, #c45cf0, #6f7cff);
 }
 
-* { margin: 0; padding: 0; box-sizing: border-box; }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
 body {
     min-height: 100vh;
     display: flex;
     justify-content: center;
-    align-items: flex-start;   /* badhu upar */
+    align-items: center;
     font-family: "IBM Plex Sans", Arial, sans-serif;
     color: var(--gray);
     background:
         radial-gradient(ellipse 55% 55% at 50% 90%, rgba(120, 30, 55, 0.25), transparent 70%),
         radial-gradient(ellipse 45% 50% at 50% 60%, rgba(60, 25, 80, 0.2), transparent 70%),
         var(--bg);
-    padding: 10px 20px 30px;
+    padding: 40px 20px;
 }
 
-.card { width: 100%; text-align: center; }
+.card {
+    width: 100%;
+    text-align: center;
+}
 
+/* Logo: center ma */
 .logo {
     display: block;
     width: 340px;
     max-width: 90%;
     height: auto;
-    margin: 0 auto 28px;   /* logo ane tagline vachche distance */
+    margin: 0 auto 32px;
+}
+
+/* "Exposed SaaS apps" jevu heading */
+h1 {
+    width: fit-content;
+    margin: 0 auto;
+    white-space: nowrap;
+    font-family: "Archivo", Arial, sans-serif;
+    font-stretch: 112%;
+    font-size: clamp(30px, 7.4vw, 92px);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    background: linear-gradient(90deg, var(--heading) 49%, var(--argus-red) 49%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
 }
 
 .tagline {
     position: relative;
+    margin-top: 18px;
     padding-bottom: 100px;
     font-family: "IBM Plex Mono", monospace;
     font-size: 13px;
@@ -45,6 +72,7 @@ body {
     letter-spacing: 3px;
 }
 
+/* Aadi line ane vachche lal line */
 .tagline::before,
 .tagline::after {
     content: "";
@@ -69,9 +97,27 @@ body {
     box-shadow: 0 0 10px var(--red);
 }
 
+/* Naam vaalu button */
+summary {
+    display: inline-block;
+    list-style: none;
+    cursor: pointer;
+    margin-bottom: 20px;
+    padding: 16px 48px;
+    background: var(--text);
+    color: var(--bg);
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+summary::-webkit-details-marker { display: none; }
+
+/* "Privacy choices" panel jevu box */
 .links {
     position: relative;
     display: grid;
+    grid-template-columns: 1fr;
     gap: 10px;
     max-width: 420px;
     margin: 0 auto;
@@ -90,31 +136,46 @@ body {
     background: var(--gradient);
 }
 
-/* White button, red font */
 .link {
     min-height: 52px;
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 12px;
-    background: var(--btn-bg);
-    color: var(--btn-red);
+    border: 1px solid #444448;
+    color: var(--text);
     text-decoration: none;
     text-transform: uppercase;
     font-family: "IBM Plex Mono", monospace;
     font-size: 14px;
     font-weight: 600;
     letter-spacing: 2px;
-    transition: transform 0.2s, box-shadow 0.2s;
+    transition: 0.2s;
 }
 
-.link:hover,
-.link:focus-visible {
-    transform: translateY(-3px);
-    box-shadow: 0 0 20px rgba(224, 49, 63, 0.6);
+.link:hover {
+    background: var(--text);
+    border-color: var(--text);
+    color: var(--bg);
 }
 
-.link svg { width: 18px; height: 18px; fill: currentColor; }
+.link svg {
+    width: 18px;
+    height: 18px;
+    fill: currentColor;
+}
+
+/* "Accept all" jevu solid button */
+.instagram {
+    background: var(--text);
+    border-color: var(--text);
+    color: var(--bg);
+}
+
+.instagram:hover {
+    background: transparent;
+    color: var(--text);
+}
 
 .footer {
     margin-top: 36px;
@@ -124,8 +185,62 @@ body {
     color: #75747a;
 }
 
+/* Mobile */
 @media (max-width: 600px) {
-    .tagline { font-size: 11px; letter-spacing: 2px; }
+    .tagline { font-size: 12px; }
     .links { padding: 22px 18px; }
 }
+
+/* Pahela page nu button */
+.button { display:inline-block; margin-top:32px; padding:16px 48px; text-decoration:none; background:var(--text); color:var(--bg); font-family:"IBM Plex Mono",monospace; font-weight:600; letter-spacing:2px; }
+.button + .links { margin-top: 20px; }
+
+/* Social Links button effect */
+.button {
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.button::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -75%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.6), transparent);
+    transform: skewX(-20deg);
+    transition: left 0.5s;
+}
+
+.button:hover,
+.button:focus-visible {
+    background: linear-gradient(90deg, #ff5c7a, #c45cf0, #6f7cff) !important;
+    color: #ffffff !important;
+    transform: translateY(-4px);
+    box-shadow: 0 0 28px rgba(196, 92, 240, 0.7);
+}
+
+.button:hover::after {
+    left: 125%;
+}
+
+.button:active {
+    transform: scale(0.96);
+}
+
+
+/* AIMZ: logo ane tagline upar */
+body { align-items: flex-start; padding-top: 10px; }
+.logo { margin: 0 auto 28px; }
+.tagline { margin-top: 0; }
+
+/* Badha button: white background, red font */
+.link, .link:hover {
+    background: #ffffff;
+    color: #e0313f;
+    border-color: #ffffff;
+}
+.link:hover { box-shadow: 0 0 20px rgba(224, 49, 63, 0.6); }
 
