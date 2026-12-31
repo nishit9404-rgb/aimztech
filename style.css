@@ -244,3 +244,12 @@ body { align-items: flex-start; padding-top: 10px; }
 }
 .link:hover { box-shadow: 0 0 20px rgba(224, 49, 63, 0.6); }
 
+/* AIMZ logo ni vadharani safed jagya kapo */
+.logo {
+    width: 340px;
+    height: 200px;
+    object-fit: cover;
+    margin: 10px auto 28px;
+    border-radius: 12px;
+}
+
