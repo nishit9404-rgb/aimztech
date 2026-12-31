@@ -17,7 +17,7 @@ body {
 
 .card { width: 100%; max-width: 900px; text-align: center; }
 
-/* Logo ni khali safed jagya kape chhe */
+/* Logo */
 .logo {
     display: block;
     width: 340px;
@@ -35,7 +35,7 @@ body {
     margin-bottom: 40px;
 }
 
-/* Website jevo goal (pill) box */
+/* Website */
 .links {
     display: flex;
     gap: 10px;
