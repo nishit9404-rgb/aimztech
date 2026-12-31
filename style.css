@@ -1,20 +1,147 @@
 @import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap");
-:root { --primary:#ff385c; --primary-dark:#e31c5f; --dark:#222222; --gray:#6a6a6a; --border:#dddddd; --white:#ffffff; }
-* { margin:0; padding:0; box-sizing:border-box; }
-body { min-height:100vh; display:flex; justify-content:center; align-items:center; font-family:"Manrope",Arial,sans-serif; background:var(--white); color:var(--dark); padding:40px 20px; -webkit-font-smoothing:antialiased; }
-.card { width:100%; display:flex; flex-direction:column; align-items:center; text-align:center; }
-.logo { order:-2; width:240px; max-width:80%; height:auto; margin:0 auto 16px; }
-.tagline { order:-1; margin-bottom:18px; color:var(--primary); font-size:12.5px; font-weight:800; letter-spacing:1.5px; }
-h1 { font-size:clamp(44px,8vw,85px); font-weight:800; line-height:1.02; letter-spacing:-0.05em; }
-details { width:100%; margin-top:32px; }
-summary { display:inline-block; list-style:none; cursor:pointer; padding:16px 48px; border-radius:50px; background:var(--primary); color:var(--white); font-weight:800; }
-summary::-webkit-details-marker { display:none; }
-.links { width:100%; max-width:420px; display:flex; flex-direction:column; gap:14px; margin:20px auto 0; }
-.link { width:100%; min-height:60px; display:flex; align-items:center; justify-content:center; gap:12px; border:1px solid var(--border); border-radius:50px; box-shadow:0 3px 14px rgba(0,0,0,0.09); text-decoration:none; font-size:15px; font-weight:700; color:var(--dark); transition:background 0.2s; }
-.link:hover { background:#f7f7f7; }
-.link svg { width:20px; height:20px; fill:var(--primary); }
-.x { background:var(--primary); border-color:var(--primary); }
-.x:hover { background:var(--primary-dark); }
-.x svg { fill:var(--white); }
-.footer { margin-top:48px; color:var(--gray); font-size:13px; }
+
+:root {
+    --primary: #ff385c;
+    --primary-dark: #e31c5f;
+    --dark: #222222;
+    --gray: #6a6a6a;
+    --border: #dddddd;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Manrope", Arial, sans-serif;
+    background: var(--white);
+    color: var(--dark);
+    padding: 40px 20px;
+    -webkit-font-smoothing: antialiased;
+}
+
+.card {
+    width: 100%;
+    text-align: center;
+}
+
+/* Logo: center ma */
+.logo {
+    order: -2;
+    width: 240px;
+    max-width: 80%;
+    height: auto;
+    margin: 0 auto 16px;
+}
+
+/* Heading: tagline upar, motu heading niche */
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.tagline {
+    order: -1;
+    margin-bottom: 18px;
+    color: var(--primary);
+    font-size: 12.5px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+h1 {
+    font-size: clamp(44px, 8vw, 85px);
+    font-weight: 800;
+    line-height: 1.02;
+    letter-spacing: -0.05em;
+}
+
+/* Naam vaalu button */
+details {
+    width: 100%;
+    margin-top: 32px;
+}
+
+summary {
+    display: inline-block;
+    list-style: none;
+    cursor: pointer;
+    padding: 16px 48px;
+    border-radius: 50px;
+    background: var(--primary);
+    color: var(--white);
+    font-weight: 800;
+}
+
+summary::-webkit-details-marker { display: none; }
+
+/* Links: ek ni niche ek */
+.links {
+    width: 100%;
+    max-width: 420px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 20px auto 0;
+}
+
+.link {
+    width: 100%;
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    border: 1px solid var(--border);
+    border-radius: 50px;
+    box-shadow: 0 3px 14px rgba(0, 0, 0, 0.09);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--dark);
+    transition: background 0.2s;
+}
+
+.link:hover {
+    background: #f7f7f7;
+}
+
+.link svg {
+    width: 20px;
+    height: 20px;
+    fill: var(--primary);
+}
+
+/* X: pink button */
+.x {
+    background: var(--primary);
+    border-color: var(--primary);
+}
+
+.x:hover {
+    background: var(--primary-dark);
+}
+
+.x svg {
+    fill: var(--white);
+}
+
+.footer {
+    margin-top: 48px;
+    color: var(--gray);
+    font-size: 13px;
+}
+
+/* Pahela page nu button */
+.button { display:inline-block; margin-top:32px; padding:16px 48px; text-decoration:none; border-radius:50px; background:var(--primary); color:var(--white); font-weight:800; }
+.button + .links { margin-top: 20px; }
+
 
