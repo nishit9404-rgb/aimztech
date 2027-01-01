@@ -17,7 +17,7 @@ body {
 
 .card { width: 100%; max-width: 900px; text-align: center; }
 
-/* Logo */
+/* Logo ni khali safed jagya kape chhe */
 .logo {
     display: block;
     width: 340px;
@@ -35,7 +35,7 @@ body {
     margin-bottom: 40px;
 }
 
-/* Website */
+/* Website jevo goal (pill) box */
 .links {
     display: flex;
     gap: 10px;
@@ -96,3 +96,6 @@ body {
 .link { flex: none; }
 @media (max-width: 600px) { .links { padding: 0; } }
 
+/* Username black, logo pink j rahese */
+.link { color: #000000; text-transform: none; }
+.link svg { color: #ff385c; }
